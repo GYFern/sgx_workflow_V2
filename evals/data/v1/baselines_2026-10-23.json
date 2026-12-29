@@ -1,0 +1,57 @@
+{
+  "sgx-workflow-dev-summary.answer": {
+    "version": "commit-f0172b0",
+    "experiment": "sgx-workflow-dev-summary.answer-commit-f0172b0-bdb03eff",
+    "date": "2026-10-23T14:59:06",
+    "pass_rate": 0.0,
+    "passed": [],
+    "tests_run": [
+      "372d5adc-a91d-4624-b5a3-67a88eba03b1",
+      "4851c3a6-5dc0-436d-9b41-4bedd1da95c9",
+      "549e70fc-d91d-496b-83a3-0711ca723f5e",
+      "6c0675e3-9df1-4b85-a9e3-acc8cc907d6e",
+      "793ebb54-882e-4233-ba9f-3695b77e6f1c",
+      "7dc52068-48fc-4f84-ac2c-e88c472a3143",
+      "91b684a3-40f5-477c-bfa6-e06bee4e0569",
+      "93a76174-cdf0-4355-8d65-cc5d30bf3622",
+      "aa3262a6-cc29-406b-ab05-22a0444e5176",
+      "b7797288-297c-4178-b998-8aceed92e695",
+      "c4322869-12e0-4333-acb2-8f370ece5a49"
+    ]
+  },
+  "sgx-workflow-dev-analyst.call": {
+    "version": "commit-f0172b0",
+    "experiment": "sgx-workflow-dev-analyst.call-commit-f0172b0-a8b159d7",
+    "date": "2026-10-23T15:00:16",
+    "pass_rate": 0.0,
+    "passed": [],
+    "tests_run": [
+      "128e8734-a129-46ba-afed-7ccb1205c3f2",
+      "9817b9fd-8548-4c79-9eea-f7caf23014b8",
+      "cb906db6-6f1b-4a2b-946a-8f7af7885f15",
+      "f0c0e0e5-6371-404c-bfe9-717a41dbee02"
+    ]
+  },
+  "sgx-workflow-dev-v3.page": {
+    "version": "commit-f0172b0",
+    "experiment": "sgx-workflow-dev-v3.page-commit-f0172b0-444d8b61",
+    "date": "2026-10-23T15:02:27",
+    "pass_rate": 0.091,
+    "passed": [
+      "2ad363bb-3623-41d2-8dba-946766a72da3"
+    ],
+    "tests_run": [
+      "037f5735-29f1-44f9-b999-0d87cc141a6c",
+      "2ad363bb-3623-41d2-8dba-946766a72da3",
+      "62e9475a-f58f-4ccf-b074-19fa6851b8ea",
+      "77aa0731-3572-4c9f-9706-18c8321b2595",
+      "78e1e06b-c765-4d4e-a72f-5f0a47e7fd65",
+      "847db97b-7c7c-4982-b92e-0b2989cc958d",
+      "9baf8e23-ea6a-4b01-88cd-ca458cb51431",
+      "9c658d4e-75ba-4b37-adb4-b547d4794e34",
+      "a63d5465-018a-441e-8c2d-9ad6078d249e",
+      "acfd22c8-379e-4d6a-bf8a-d094d722589e",
+      "e2d2c19a-fd83-45c1-9822-72c0b875b8d8"
+    ]
+  }
+}

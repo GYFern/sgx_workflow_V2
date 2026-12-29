@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+
+# Derived caches/bundles -- regenerable via ingestion/fetch_and_ingest_batch.py
+# from the source documents in "../Data_Reports_for Agents/" (outside this
+# repo), not meant to be committed.
+data/ocr_cache/
+data/resolved_cache/
+data/bundles/
+
+# Per-call Gemini token usage log (app/token_tracker.py) and per-batch
+# duration log (app/batch_tracker.py) -- regenerated as the pipeline runs.
+data/token_usage.xlsx
+data/batch_log.xlsx

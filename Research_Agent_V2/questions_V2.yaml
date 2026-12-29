@@ -1,0 +1,134 @@
+# Fixed question set for the Research agent. Each question maps to exactly
+# one source -- the agent does not choose which server to call, only whether
+# a web-search fallback is needed (see app/quality_gate.py).
+#
+# Quantitative questions are handled as one consolidated call to
+# get_quantitative_indicators() (mcp_servers/yfinance_server.py) -- that
+# function already covers every indicator below, so there's no per-question
+# breakdown to define here.
+quantitative:
+  source: yfinance
+  function: get_quantitative_indicators
+  indicators:
+    - Trailing P/E
+    - Forward P/E
+    - PEG ratio
+    - P/B ratio
+    - Position in 52-week range
+    - Dividend yield
+    - Revenue growth
+    - Net profit margin
+    - Net profit growth
+    - Diluted EPS
+    - Dividend payout ratio
+    - Return on assets
+    - Return on equity
+    - Operating CF / Net income
+    - CAPEX ratio
+    - Free cash flow
+    - Free cash flow growth
+    - Current ratio
+    - Cash ratio
+    - Total debt / EBITDA
+    - Total debt / Shareholder equity
+    - NAV (book value) per share
+
+# Qualitative questions, grouped by checklist header. Each header is a
+# "watchlist" OKF concept every ingested annual report is checked against
+# (see app/headers.py, app/ingestion/build_bundle.py) -- guaranteed to be
+# looked up for every question under it, with hybrid search over the
+# ticker's OTHER concepts supplying any supplementary context (see
+# app/retrieval/qa_pipeline.py). `keywords` steer that hybrid search (BM25 +
+# embedding), same role as OKF Wiki Builder's Strategies_CDP.docx Keywords
+# column. Optional `instructions` (answer format, what to fall back to) go
+# ONLY to the answering LLM -- kept out of `text` so retrieval and ingestion
+# search on the question itself, not on formatting directions.
+qualitative:
+  - header: "Remuneration"
+    questions:
+      - id: remuneration_compensation_packages
+        text: "What are the compensation packages of the management team?"
+        instructions: >-
+          If there are no specific details, provide relevant information
+          related to compensation packages.
+        keywords: [compensation package, executive pay, director fees, remuneration]
+      - id: remuneration_share_options
+        text: "What are the share options awarded to employees?"
+        instructions: >-
+          If there are no specific details, provide relevant information
+          related to the reward of employees with shares/equity as part of
+          compensation.
+        keywords: [share options, share-based compensation, share awards, employee share option scheme, performance share plan]
+
+  - header: "Insider Transactions"
+    questions:
+      - id: insider_share_movements
+        text: >-
+          Provide any relevant information related to key members of
+          management trading shares of the company on a personal capacity.
+        keywords: [insider trading, director dealings, shares traded, insider movement, directors' interests, acquisition of shares, disposal of shares]
+      - id: insider_management_ownership
+        text: >-
+          What is the percentage/number/value of ownership that individuals
+          from management have in a company? This can be found in statistics
+          of shareholding.
+        instructions: >-
+          If there are no specific details, provide relevant information
+          related to share ownership by management.
+        keywords: [management ownership, shareholding statistics, substantial shareholder, insider ownership, directors' interests]
+      - id: insider_share_buybacks
+        text: "Did the company carry out share buybacks?"
+        instructions: >-
+          If there are no specific details, provide relevant information
+          related to share buybacks.
+        keywords: [share buyback, treasury shares, share repurchase]
+
+  - header: "Management qualifications and experience"
+    questions:
+      - id: management_key_members
+        text: "Who are the key members of management?"
+        keywords: [key management, board of directors, executive team, management profile]
+      - id: management_background
+        text: "What is the background (experience, skills, qualifications) of management?"
+        instructions: >-
+          Organise the information in a simple table with background
+          matching to person.
+        keywords: [management experience, qualifications, biography, prior experience, skills]
+
+  - header: "Understanding the business fundamentals"
+    questions:
+      - id: fundamentals_core_business_markets
+        text: >-
+          What is the company's core business and how does the company make
+          money (i.e. what are products/services the business is providing
+          to consumers?), and which geographical markets is the company
+          serving?
+        keywords: [core business, business model, products, services, revenue model, geographical markets, geographic segments, countries of operation, regional presence]
+
+  - header: "Company Growth"
+    questions:
+      - id: growth_drivers
+        text: >-
+          What are the company's growth drivers/strategies/initiatives to
+          grow the business further? (eg. new products/services, expansion
+          plans, acquisitions)
+        keywords: [growth drivers, growth strategy, new products, expansion plans, acquisitions]
+      - id: growth_largest_contributors
+        text: >-
+          What (products/services/customer profile/geographical segments)
+          are the largest contributors to revenue/earnings?
+        keywords: [business segment, revenue contribution, earnings breakdown, customer profile, geographical segment]
+      - id: growth_capital_allocation
+        text: "Provide any relevant information related to the use of cash for capital allocation."
+        keywords: [capital allocation, capital expenditure, dividends, acquisitions, use of cash]
+
+  - header: "Key risks and challenges"
+    questions:
+      - id: risks_key_risks
+        text: >-
+          What are the key risks (eg. market, credit, liquidity, operational)
+          faced by the company and actions to mitigate risks?
+        keywords: [key risks, risk factors, principal risks, financial risk management, market risk, credit risk, liquidity risk, operational risk, risk mitigation, risk management]
+      - id: risks_challenges
+        text: "What are the challenges faced by the company and actions to mitigate challenges?"
+        keywords: [challenges, headwinds, operating environment, outlook, competition, mitigation, measures taken]

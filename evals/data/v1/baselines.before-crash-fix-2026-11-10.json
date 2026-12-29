@@ -1,0 +1,48 @@
+{
+  "sgx-workflow-dev-summary.answer": {
+    "version": "gpt5mini-2026-10-28",
+    "experiment": "sgx-workflow-dev-summary.answer-gpt5mini-2026-10-28-68591085",
+    "date": "2026-10-28T19:17:17",
+    "pass_rate": 0.0,
+    "passed": [],
+    "tests_run": [
+      "70f184cf-b5bb-48b6-b8e1-8b7139a01608",
+      "8722d5c4-c323-477f-a1f6-3299f6315433",
+      "9671ecd8-719d-4744-a750-9d51561d994a",
+      "c4e3ed49-15f8-492d-b5b6-9ee389a54d7f",
+      "d7b0cf54-eb2a-48f0-a80d-8136667e8233"
+    ]
+  },
+  "sgx-workflow-dev-analyst.call": {
+    "version": "gpt5mini-2026-10-28",
+    "experiment": "sgx-workflow-dev-analyst.call-gpt5mini-2026-10-28-f39e10d6",
+    "date": "2026-10-28T19:17:42",
+    "pass_rate": 0.0,
+    "passed": [],
+    "tests_run": [
+      "06b2ad5e-57cd-4e2f-a784-b2d8f01935d6",
+      "2d069891-0cc8-4857-8e44-301f132cfc0d",
+      "b7155de1-bb1c-49bf-a7e0-31d163ac37b7"
+    ]
+  },
+  "sgx-workflow-dev-v3.page": {
+    "version": "gpt5mini-2026-10-28",
+    "experiment": "sgx-workflow-dev-v3.page-gpt5mini-2026-10-28-c4ea2e82",
+    "date": "2026-10-28T19:19:17",
+    "pass_rate": 1.0,
+    "passed": [
+      "1377c271-0a30-4c7f-bf32-cfae3679145e",
+      "47fd5050-ac52-442d-9c2c-c051364c9ba1",
+      "53eb321e-61aa-4f8c-a052-c6d1411b85f0",
+      "65466b36-b73f-4dcd-a06c-b7e937a4587a",
+      "bda90b3b-b9e5-4f7f-845b-f4d00012ef5e"
+    ],
+    "tests_run": [
+      "1377c271-0a30-4c7f-bf32-cfae3679145e",
+      "47fd5050-ac52-442d-9c2c-c051364c9ba1",
+      "53eb321e-61aa-4f8c-a052-c6d1411b85f0",
+      "65466b36-b73f-4dcd-a06c-b7e937a4587a",
+      "bda90b3b-b9e5-4f7f-845b-f4d00012ef5e"
+    ]
+  }
+}

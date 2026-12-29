@@ -1,0 +1,7 @@
+langsmith>=0.16   # SmithDB v2 query methods (evals/smithdb.py)
+openai
+deepeval
+pypdf
+pypdfium2  # text layer clipped to the visible page (evals/checks.py _clipped_text)
+python-dotenv
+pytest>=8  # unit tests of code-only rules (evals/unit_tests.py)

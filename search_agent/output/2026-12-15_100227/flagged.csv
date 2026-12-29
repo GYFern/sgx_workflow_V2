@@ -1,0 +1,48 @@
+rank,ticker,name,score,criteria_met,new_to_you,new_since_last_run,last_run,price,currency,pe,peg,pb,range_52w,div_yield,market_cap_sgd_b,traded_value_sgd_m
+1,F34.SI,Wilmar International Limited,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",2.8500,SGD,9.83,,0.48,9.30,5.38,17.80,21.25
+2,A17U.SI,CapitaLand Ascendas REIT,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",2.1000,SGD,13.12,,0.92,7.87,7.25,10.49,96.58
+3,C07.SI,Jardine Matheson Southeast Asia Limited,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",23.5500,SGD,7.29,,0.68,9.51,6.17,9.31,7.23
+4,C09.SI,City Developments Limited,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",6.0400,SGD,6.64,,0.58,0.98,5.12,5.40,13.33
+5,ME8U.SI,Mapletree Industrial Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",1.6100,SGD,0.27,,0.99,8.77,7.71,4.60,14.89
+6,J69U.SI,Frasers Centrepoint Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",2.0900,SGD,11.61,,0.90,17.65,6.00,4.28,16.49
+7,K71U.SI,Keppel REIT,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",0.8000,SGD,7.27,,0.64,8.70,4.42,3.99,10.47
+8,T82U.SI,Suntec Real Estate Investment Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",1.2400,SGD,11.27,,0.61,10.53,6.56,3.67,10.33
+9,HMN.SI,CapitaLand Ascott Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",0.8100,SGD,11.57,,0.71,12.20,7.59,3.12,4.84
+10,E5H.SI,Golden Agri-Resources Ltd,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.2400,SGD,6.00,,0.34,12.00,4.05,3.04,7.58
+11,C52.SI,ComfortDelGro Corporation Limited,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",1.1700,SGD,11.70,,0.98,11.36,6.80,2.53,8.10
+12,SET.SI,Stoneweg Europe Stapled Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",1.4500,EUR,14.50,,0.72,14.71,9.36,2.26,0.68
+13,JYEU.SI,Lendlease Global Commercial REIT,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.5600,SGD,14.00,,0.80,31.03,4.16,1.89,10.29
+14,CY6U.SI,CapitaLand India Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.8750,SGD,4.17,,0.71,9.18,5.85,1.30,2.88
+15,UIBU.SI,UI Boustead Real Estate Investment Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.7300,SGD,14.60,,0.85,13.79,5.08,1.00,4.32
+16,G92.SI,China Aviation Oil (Singapore) Corporation Ltd,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",1.0400,SGD,6.93,,0.48,1.52,4.82,0.89,1.05
+17,DCRU.SI,Digital Core REIT,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.4250,USD,14.17,,0.54,9.09,8.57,0.70,1.47
+18,U11.SI,United Overseas Bank Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",33.9700,SGD,8.47,,1.13,1.93,5.21,55.93,130.73
+19,J36.SI,Jardine Matheson Holdings Limited,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,False,True,"Tue 8 Dec 2026, 5:25pm",57.2100,USD,15.22,,0.59,14.70,4.09,21.70,33.73
+20,9CI.SI,CapitaLand Investment Limited,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",2.2000,SGD,55.00,,0.88,4.85,5.53,10.99,25.28
+21,Y92.SI,Thai Beverage Public Company Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",0.4200,SGD,10.50,,44.40,13.33,5.95,10.56,5.94
+22,D01.SI,DFI Retail Group Holdings Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",3.5400,USD,12.21,,23.44,28.49,4.66,6.23,6.32
+23,G13.SI,Genting Singapore Limited,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",0.5150,SGD,17.17,,0.77,4.84,7.84,6.21,12.28
+24,N2IU.SI,Mapletree Pan Asia Commercial Trust,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",1.1100,SGD,22.20,,0.64,9.52,7.20,5.87,15.30
+25,U14.SI,UOL Group Limited,3,P/E <= 15; P/B <= 1; 52w position < 50%,True,False,"Tue 8 Dec 2026, 5:25pm",6.8900,SGD,10.94,,0.49,1.92,2.61,5.84,10.47
+26,M44U.SI,Mapletree Logistics Trust,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.9950,SGD,24.88,,0.78,7.41,7.34,5.12,14.51
+27,5E2.SI,Seatrium Limited,3,P/E <= 15; P/B <= 1; 52w position < 50%,False,False,"Tue 8 Dec 2026, 5:25pm",1.3000,SGD,8.12,,0.60,7.63,2.34,4.40,26.76
+28,EB5.SI,First Resources Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",2.3400,SGD,6.32,,1.43,12.39,7.71,3.62,6.79
+29,BUOU.SI,Frasers Logistics & Commercial Trust,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",0.7700,SGD,77.00,,0.71,8.20,7.71,2.94,10.14
+30,H02.SI,Haw Par Corporation Limited,3,P/E <= 15; P/B <= 1; 52w position < 50%,True,False,"Tue 8 Dec 2026, 5:25pm",12.2700,SGD,11.80,,0.57,5.06,3.28,2.72,2.53
+31,U10.SI,UOB-Kay Hian Holdings Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",2.7300,SGD,8.81,,1.14,9.25,4.51,2.69,3.26
+32,P8Z.SI,Bumitama Agri Ltd.,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",1.1600,SGD,7.73,,1.98,2.19,8.39,2.01,3.00
+33,8YZ.SI,Yangzijiang Maritime Development Ltd.,3,P/E <= 15; P/B <= 1; 52w position < 50%,True,False,"Tue 8 Dec 2026, 5:25pm",0.5550,SGD,13.88,,0.70,23.81,0.93,1.94,3.63
+34,TS0U.SI,OUE Real Estate Investment Trust,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.3350,SGD,33.50,,0.60,8.33,7.61,1.86,0.52
+35,9A4U.SI,ESR-REIT,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",1.9500,SGD,97.50,,0.78,10.31,11.68,1.58,1.78
+36,NTDU.SI,NTT DC REIT,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.9000,USD,90.00,,0.80,25.58,11.04,1.22,3.55
+37,F03.SI,Food Empire Holdings Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,False,False,"Tue 8 Dec 2026, 5:25pm",1.7400,SGD,12.43,,1.87,14.52,4.83,1.14,2.60
+38,O5RU.SI,AIMS APAC REIT,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",1.3100,SGD,9.36,,1.02,10.00,7.72,1.08,1.94
+39,AP4.SI,Riverstone Holdings Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,False,True,"Tue 8 Dec 2026, 5:25pm",0.7250,SGD,14.50,,7.66,18.75,5.55,1.07,1.07
+40,P40U.SI,Starhill Global Real Estate Investment Trust,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.4550,SGD,22.75,,0.64,3.33,8.36,1.06,1.11
+41,AU8U.SI,CapitaLand China Trust,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.5650,SGD,,,0.54,3.92,8.67,0.99,1.13
+42,Q5T.SI,Far East Hospitality Trust,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.4750,SGD,23.75,,0.54,6.25,7.01,0.98,0.57
+43,J85.SI,CDL Hospitality Trusts,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.6250,SGD,,,0.46,5.45,7.97,0.95,1.09
+44,CRPU.SI,Sasseur Real Estate Investment Trust,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",0.6050,SGD,15.13,,0.73,14.81,11.22,0.77,1.10
+45,S08.SI,Singapore Post Limited,3,P/E <= 15; P/B <= 1; 52w position < 50%,True,False,"Tue 8 Dec 2026, 5:25pm",0.2700,SGD,6.75,,0.50,12.12,1.15,0.61,1.76
+46,PCT.SI,PC Partner Group Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,True,False,"Tue 8 Dec 2026, 5:25pm",1.5100,SGD,4.58,,6.21,24.15,10.20,0.59,3.90
+47,E3B.SI,Wee Hur Holdings Ltd.,3,P/E <= 15; P/B <= 1; 52w position < 50%,True,False,"Tue 8 Dec 2026, 5:25pm",0.5800,SGD,7.25,,0.78,8.86,2.68,0.53,0.58

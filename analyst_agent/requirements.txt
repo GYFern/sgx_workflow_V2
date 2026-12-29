@@ -1,0 +1,6 @@
+# All already installed in the shared ..\.venv_invest (the workflow's, in Investment_Workflow).
+python-dotenv>=1.0
+pydantic>=2.0
+google-genai>=0.3
+python-docx>=1.0
+openpyxl>=3.1

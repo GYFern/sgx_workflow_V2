@@ -1,0 +1,15 @@
+# Minimal override on top of SearXNG's built-in defaults.
+# Full default settings: https://github.com/searxng/searxng/blob/master/searx/settings.yml
+use_default_settings: true
+
+server:
+  # Regenerate this for anything beyond local/single-user use:
+  #   python -c "import secrets; print(secrets.token_hex(32))"
+  secret_key: "CHANGE_ME_LOCAL_DEV_ONLY_REGENERATE_ME"
+  limiter: false
+
+search:
+  # JSON is disabled by default in SearXNG; the MCP server needs it.
+  formats:
+    - html
+    - json

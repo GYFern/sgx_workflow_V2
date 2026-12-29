@@ -1,0 +1,308 @@
+{
+ "sgx-workflow-v2-summary.answer:regression": [
+  {
+   "version": "commit-23507b2",
+   "date": "2026-11-23T15:51:09",
+   "results": {
+    "c4f6cb1f-d54e-4d20-9471-f47b4af0fad4": "pass",
+    "55cbe524-db62-479b-8c4d-c5b6aa3b7053": "flaky"
+   }
+  },
+  {
+   "version": "commit-23507b2",
+   "date": "2026-11-26T18:42:19",
+   "results": {
+    "08d8d45b-2d96-47fd-90e6-32e0380b4e43": "pass",
+    "c4f6cb1f-d54e-4d20-9471-f47b4af0fad4": "pass",
+    "eb7b8f68-5af0-4ed2-923a-29f6c108eef7": "pass",
+    "55cbe524-db62-479b-8c4d-c5b6aa3b7053": "flaky"
+   }
+  },
+  {
+   "version": "commit-b12d98a",
+   "date": "2026-12-03T13:40:45",
+   "results": {
+    "5a742673-9da4-4f8e-ae43-460b1c4c7491": "pass",
+    "08d8d45b-2d96-47fd-90e6-32e0380b4e43": "pass",
+    "eb7b8f68-5af0-4ed2-923a-29f6c108eef7": "pass",
+    "edd142a0-7d9c-4d56-8dfe-37c1ccc42db1": "pass",
+    "c4f6cb1f-d54e-4d20-9471-f47b4af0fad4": "pass",
+    "55cbe524-db62-479b-8c4d-c5b6aa3b7053": "pass"
+   }
+  },
+  {
+   "version": "commit-db60051",
+   "date": "2026-12-07T15:28:30",
+   "results": {
+    "5a742673-9da4-4f8e-ae43-460b1c4c7491": "flaky",
+    "08d8d45b-2d96-47fd-90e6-32e0380b4e43": "pass",
+    "eb7b8f68-5af0-4ed2-923a-29f6c108eef7": "flaky",
+    "edd142a0-7d9c-4d56-8dfe-37c1ccc42db1": "pass",
+    "c4f6cb1f-d54e-4d20-9471-f47b4af0fad4": "flaky",
+    "55cbe524-db62-479b-8c4d-c5b6aa3b7053": "pass"
+   }
+  },
+  {
+   "version": "commit-d295054",
+   "date": "2026-12-08T17:51:04",
+   "results": {
+    "5a742673-9da4-4f8e-ae43-460b1c4c7491": "pass",
+    "b85abe7b-40d4-4afa-be4b-0c069b070427": "pass",
+    "96151a32-2f1e-4db0-96ce-31c9298f5b01": "fail",
+    "9b65c165-8529-4134-81c0-0a58c54ede51": "flaky",
+    "08d8d45b-2d96-47fd-90e6-32e0380b4e43": "flaky",
+    "edd142a0-7d9c-4d56-8dfe-37c1ccc42db1": "pass",
+    "f2a55672-47e1-47c9-8328-1352e5670fe1": "flaky",
+    "eb7b8f68-5af0-4ed2-923a-29f6c108eef7": "pass",
+    "c4f6cb1f-d54e-4d20-9471-f47b4af0fad4": "pass",
+    "55cbe524-db62-479b-8c4d-c5b6aa3b7053": "flaky"
+   }
+  },
+  {
+   "version": "commit-10c3ede",
+   "date": "2026-12-18T17:01:55",
+   "results": {
+    "9b65c165-8529-4134-81c0-0a58c54ede51": "pass",
+    "96151a32-2f1e-4db0-96ce-31c9298f5b01": "flaky",
+    "053a6ea9-78e1-46c2-a6b1-1ec3c9331ed1": "pass",
+    "a7f968fd-ab8d-4479-99f0-0cedd14f3e44": "pass",
+    "5a742673-9da4-4f8e-ae43-460b1c4c7491": "pass",
+    "b85abe7b-40d4-4afa-be4b-0c069b070427": "pass",
+    "08d8d45b-2d96-47fd-90e6-32e0380b4e43": "pass",
+    "edd142a0-7d9c-4d56-8dfe-37c1ccc42db1": "flaky",
+    "eb7b8f68-5af0-4ed2-923a-29f6c108eef7": "pass",
+    "c4f6cb1f-d54e-4d20-9471-f47b4af0fad4": "pass",
+    "55cbe524-db62-479b-8c4d-c5b6aa3b7053": "flaky",
+    "f2a55672-47e1-47c9-8328-1352e5670fe1": "pass"
+   }
+  }
+ ],
+ "sgx-workflow-v2-analyst.call:regression": [
+  {
+   "version": "commit-23507b2",
+   "date": "2026-11-23T15:52:35",
+   "results": {
+    "d7ac8c2f-3893-4293-9d5a-cd0f5cb5dce7": "pass",
+    "84658eeb-3db8-4139-824b-bb7b288d4db6": "fail"
+   }
+  },
+  {
+   "version": "commit-23507b2",
+   "date": "2026-11-26T18:44:53",
+   "results": {
+    "f3aa9def-3535-4393-9581-d5c877702724": "pass",
+    "84658eeb-3db8-4139-824b-bb7b288d4db6": "flaky",
+    "fec13a77-047f-4a98-b730-39b557959b43": "flaky",
+    "d7ac8c2f-3893-4293-9d5a-cd0f5cb5dce7": "pass"
+   }
+  },
+  {
+   "version": "commit-b12d98a",
+   "date": "2026-12-03T13:45:21",
+   "results": {
+    "f3aa9def-3535-4393-9581-d5c877702724": "pass",
+    "84658eeb-3db8-4139-824b-bb7b288d4db6": "flaky",
+    "fd1db441-a319-4c83-8eaa-e437ecc56c72": "pass",
+    "d860f3a2-e8e1-4b61-b933-57145caf0c11": "pass",
+    "fec13a77-047f-4a98-b730-39b557959b43": "fail",
+    "d7ac8c2f-3893-4293-9d5a-cd0f5cb5dce7": "pass"
+   }
+  },
+  {
+   "version": "commit-db60051",
+   "date": "2026-12-07T15:31:57",
+   "results": {
+    "d7ac8c2f-3893-4293-9d5a-cd0f5cb5dce7": "fail",
+    "f3aa9def-3535-4393-9581-d5c877702724": "pass",
+    "fd1db441-a319-4c83-8eaa-e437ecc56c72": "pass",
+    "d860f3a2-e8e1-4b61-b933-57145caf0c11": "fail"
+   }
+  },
+  {
+   "version": "commit-d295054",
+   "date": "2026-12-08T17:55:45",
+   "results": {
+    "cc25b07c-e31a-4ea3-a25a-a8f6c2b14a5a": "flaky",
+    "8ca4a210-314b-49a1-9adc-549b268947ad": "pass",
+    "3792daae-01b5-4016-a0ba-c2a54c8d92dd": "fail",
+    "8085b51f-3309-4a44-9335-4d34c9870c68": "pass",
+    "f3aa9def-3535-4393-9581-d5c877702724": "pass",
+    "fd1db441-a319-4c83-8eaa-e437ecc56c72": "pass",
+    "d7ac8c2f-3893-4293-9d5a-cd0f5cb5dce7": "pass",
+    "d860f3a2-e8e1-4b61-b933-57145caf0c11": "fail"
+   }
+  },
+  {
+   "version": "commit-10c3ede",
+   "date": "2026-12-18T17:07:06",
+   "results": {
+    "7c707f48-56cb-400b-bdc8-65e326a800db": "pass",
+    "8ca4a210-314b-49a1-9adc-549b268947ad": "pass",
+    "cc25b07c-e31a-4ea3-a25a-a8f6c2b14a5a": "flaky",
+    "92b11d14-0866-41f5-b93a-980c4b1cd198": "pass",
+    "f3aa9def-3535-4393-9581-d5c877702724": "pass",
+    "3792daae-01b5-4016-a0ba-c2a54c8d92dd": "flaky",
+    "8085b51f-3309-4a44-9335-4d34c9870c68": "pass",
+    "d860f3a2-e8e1-4b61-b933-57145caf0c11": "flaky",
+    "fd1db441-a319-4c83-8eaa-e437ecc56c72": "pass",
+    "d7ac8c2f-3893-4293-9d5a-cd0f5cb5dce7": "pass"
+   }
+  }
+ ],
+ "sgx-workflow-v2-v3.page:regression": [
+  {
+   "version": "commit-23507b2",
+   "date": "2026-11-23T15:53:57",
+   "results": {
+    "f6e8d549-e277-4cbd-bb62-ae03adeb9544": "pass",
+    "d5ea3d65-9c3c-4fa2-8351-591b19fab54e": "pass"
+   }
+  },
+  {
+   "version": "commit-23507b2",
+   "date": "2026-11-26T18:46:11",
+   "results": {
+    "2eb2dc22-5ed5-46f2-956c-0cab1e8a359c": "pass",
+    "25fe3505-bf47-41f0-9da4-34b9be602482": "pass",
+    "f6e8d549-e277-4cbd-bb62-ae03adeb9544": "pass",
+    "d5ea3d65-9c3c-4fa2-8351-591b19fab54e": "pass"
+   }
+  },
+  {
+   "version": "commit-b12d98a",
+   "date": "2026-12-03T13:47:54",
+   "results": {
+    "2eb2dc22-5ed5-46f2-956c-0cab1e8a359c": "pass",
+    "f7551a1d-8195-4619-b565-4a7fca96aff6": "pass",
+    "25fe3505-bf47-41f0-9da4-34b9be602482": "pass",
+    "d5ea3d65-9c3c-4fa2-8351-591b19fab54e": "pass",
+    "f6e8d549-e277-4cbd-bb62-ae03adeb9544": "pass",
+    "3ac1391e-1442-40b3-b375-ee538b22601e": "pass"
+   }
+  },
+  {
+   "version": "commit-db60051",
+   "date": "2026-12-07T15:34:44",
+   "results": {
+    "f7551a1d-8195-4619-b565-4a7fca96aff6": "pass",
+    "2eb2dc22-5ed5-46f2-956c-0cab1e8a359c": "pass",
+    "25fe3505-bf47-41f0-9da4-34b9be602482": "pass",
+    "3ac1391e-1442-40b3-b375-ee538b22601e": "pass",
+    "f6e8d549-e277-4cbd-bb62-ae03adeb9544": "pass",
+    "d5ea3d65-9c3c-4fa2-8351-591b19fab54e": "pass"
+   }
+  },
+  {
+   "version": "commit-d295054",
+   "date": "2026-12-08T17:59:43",
+   "results": {
+    "1c56a39a-95ac-48ae-8023-0813737d1aa8": "pass",
+    "82572a68-088a-47e0-8091-771876e9da50": "pass",
+    "0cfcea52-7e0b-4a83-b0cf-cafcfee93742": "pass",
+    "893f89a5-ec32-45c3-98bd-14a35756534a": "pass",
+    "f7551a1d-8195-4619-b565-4a7fca96aff6": "pass",
+    "3ac1391e-1442-40b3-b375-ee538b22601e": "pass",
+    "2eb2dc22-5ed5-46f2-956c-0cab1e8a359c": "pass",
+    "25fe3505-bf47-41f0-9da4-34b9be602482": "pass",
+    "f6e8d549-e277-4cbd-bb62-ae03adeb9544": "pass",
+    "d5ea3d65-9c3c-4fa2-8351-591b19fab54e": "pass"
+   }
+  },
+  {
+   "version": "commit-10c3ede",
+   "date": "2026-12-18T17:12:08",
+   "results": {
+    "fbf50d10-de83-4ef2-aa42-cf67fe7ab285": "pass",
+    "82572a68-088a-47e0-8091-771876e9da50": "pass",
+    "1c56a39a-95ac-48ae-8023-0813737d1aa8": "pass",
+    "ec8b251c-25d2-408a-8e2e-63d0a87527e0": "flaky",
+    "0cfcea52-7e0b-4a83-b0cf-cafcfee93742": "pass",
+    "3ac1391e-1442-40b3-b375-ee538b22601e": "pass",
+    "f7551a1d-8195-4619-b565-4a7fca96aff6": "pass",
+    "893f89a5-ec32-45c3-98bd-14a35756534a": "pass",
+    "2eb2dc22-5ed5-46f2-956c-0cab1e8a359c": "pass",
+    "f6e8d549-e277-4cbd-bb62-ae03adeb9544": "pass",
+    "25fe3505-bf47-41f0-9da4-34b9be602482": "pass",
+    "d5ea3d65-9c3c-4fa2-8351-591b19fab54e": "pass"
+   }
+  }
+ ],
+ "sgx-workflow-v2-v3.image:regression": [
+  {
+   "version": "commit-23507b2",
+   "date": "2026-11-23T15:55:13",
+   "results": {
+    "30220510-1c1b-4b58-8c06-ced5b6f4d6f3": "pass",
+    "e40f0c9a-e646-410b-8256-bdda4f82a9a7": "flaky"
+   }
+  },
+  {
+   "version": "commit-23507b2",
+   "date": "2026-11-26T18:47:15",
+   "results": {
+    "30220510-1c1b-4b58-8c06-ced5b6f4d6f3": "pass",
+    "e85ccb23-0afc-4a94-812b-0c214def90a2": "pass",
+    "d4c70c54-d826-4589-8523-9fdfc2d52f0d": "pass",
+    "e40f0c9a-e646-410b-8256-bdda4f82a9a7": "pass"
+   }
+  },
+  {
+   "version": "commit-b12d98a",
+   "date": "2026-12-03T13:49:45",
+   "results": {
+    "d4c70c54-d826-4589-8523-9fdfc2d52f0d": "pass",
+    "e85ccb23-0afc-4a94-812b-0c214def90a2": "pass",
+    "30220510-1c1b-4b58-8c06-ced5b6f4d6f3": "pass",
+    "262afcf0-f5c9-4a44-8378-0e1ed97547d6": "pass",
+    "e40f0c9a-e646-410b-8256-bdda4f82a9a7": "pass",
+    "9e00c9bb-f164-4515-8264-1b246c8c67eb": "pass"
+   }
+  },
+  {
+   "version": "commit-db60051",
+   "date": "2026-12-07T15:36:35",
+   "results": {
+    "e85ccb23-0afc-4a94-812b-0c214def90a2": "pass",
+    "d4c70c54-d826-4589-8523-9fdfc2d52f0d": "pass",
+    "30220510-1c1b-4b58-8c06-ced5b6f4d6f3": "pass",
+    "e40f0c9a-e646-410b-8256-bdda4f82a9a7": "pass",
+    "9e00c9bb-f164-4515-8264-1b246c8c67eb": "pass",
+    "262afcf0-f5c9-4a44-8378-0e1ed97547d6": "pass"
+   }
+  },
+  {
+   "version": "commit-d295054",
+   "date": "2026-12-08T18:02:35",
+   "results": {
+    "773b4f5e-fb82-475b-b8bb-013b76617b96": "pass",
+    "fc102dd1-bf94-41f4-bd89-9a945fe2cc26": "pass",
+    "305bb5c2-73f4-4599-bb8b-da31341c6862": "pass",
+    "d4c70c54-d826-4589-8523-9fdfc2d52f0d": "pass",
+    "73473625-2ca0-467b-9ce8-6e8f7ab2b62e": "pass",
+    "e85ccb23-0afc-4a94-812b-0c214def90a2": "pass",
+    "30220510-1c1b-4b58-8c06-ced5b6f4d6f3": "pass",
+    "9e00c9bb-f164-4515-8264-1b246c8c67eb": "pass",
+    "e40f0c9a-e646-410b-8256-bdda4f82a9a7": "pass",
+    "262afcf0-f5c9-4a44-8378-0e1ed97547d6": "pass"
+   }
+  },
+  {
+   "version": "commit-10c3ede",
+   "date": "2026-12-18T17:15:22",
+   "results": {
+    "73473625-2ca0-467b-9ce8-6e8f7ab2b62e": "pass",
+    "773b4f5e-fb82-475b-b8bb-013b76617b96": "pass",
+    "99c8eb9a-2135-4fcf-935f-741b178fbd9f": "pass",
+    "b2876d37-1cbf-47d0-818c-dd377b3e4b04": "pass",
+    "fc102dd1-bf94-41f4-bd89-9a945fe2cc26": "pass",
+    "d4c70c54-d826-4589-8523-9fdfc2d52f0d": "pass",
+    "305bb5c2-73f4-4599-bb8b-da31341c6862": "pass",
+    "30220510-1c1b-4b58-8c06-ced5b6f4d6f3": "pass",
+    "e85ccb23-0afc-4a94-812b-0c214def90a2": "pass",
+    "262afcf0-f5c9-4a44-8378-0e1ed97547d6": "pass",
+    "9e00c9bb-f164-4515-8264-1b246c8c67eb": "pass",
+    "e40f0c9a-e646-410b-8256-bdda4f82a9a7": "pass"
+   }
+  }
+ ]
+}

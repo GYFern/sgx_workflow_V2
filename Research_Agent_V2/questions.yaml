@@ -1,0 +1,154 @@
+# Fixed question set for the Research agent. Each question maps to exactly
+# one source -- the agent does not choose which server to call, only whether
+# a web-search fallback is needed (see app/quality_gate.py).
+#
+# Quantitative questions are handled as one consolidated call to
+# get_quantitative_indicators() (mcp_servers/yfinance_server.py) -- that
+# function already covers every indicator below, so there's no per-question
+# breakdown to define here.
+quantitative:
+  source: yfinance
+  function: get_quantitative_indicators
+  indicators:
+    - Trailing P/E
+    - Forward P/E
+    - PEG ratio
+    - P/B ratio
+    - Position in 52-week range
+    - Dividend yield
+    - Revenue growth
+    - Net profit margin
+    - Net profit growth
+    - Diluted EPS
+    - Dividend payout ratio
+    - Return on assets
+    - Return on equity
+    - Operating CF / Net income
+    - CAPEX ratio
+    - Free cash flow
+    - Free cash flow growth
+    - Current ratio
+    - Cash ratio
+    - Total debt / EBITDA
+    - Total debt / Shareholder equity
+    - NAV (book value) per share
+
+# Qualitative questions, grouped by checklist header. Each header is a
+# "watchlist" OKF concept every ingested annual report is checked against
+# (see app/headers.py, app/ingestion/build_bundle.py) -- guaranteed to be
+# looked up for every question under it, with hybrid search over the
+# ticker's OTHER concepts supplying any supplementary context (see
+# app/retrieval/qa_pipeline.py). `keywords` steer that hybrid search (BM25 +
+# embedding), same role as OKF Wiki Builder's Strategies_CDP.docx Keywords
+# column.
+qualitative:
+  - header: "Remuneration"
+    questions:
+      - id: remuneration_management_ownership
+        text: >-
+          What is the percentage of ownership that individuals from
+          management have in a company? This can be found in statistics of
+          shareholding.
+        keywords: [management ownership, shareholding statistics, substantial shareholder, insider ownership]
+      - id: remuneration_compensation_packages
+        text: "What are the compensation packages of the management team?"
+        keywords: [compensation package, executive pay, director fees, remuneration]
+      - id: remuneration_stock_options
+        text: "What is the total number of stock options issued to (top-performing) employees?"
+        keywords: [stock options, employee share option scheme, ESOP, share plan]
+
+  - header: "Insider Transactions"
+    questions:
+      - id: insider_share_movements
+        text: "What is the insider movement of shares traded in the company by management?"
+        keywords: [insider trading, director dealings, shares traded, insider movement]
+      - id: insider_share_buybacks
+        text: "Did the company carry out share buybacks?"
+        keywords: [share buyback, treasury shares, share repurchase]
+
+  - header: "Positive attitude of management and transparency"
+    questions:
+      - id: management_admits_mistakes
+        text: >-
+          Does company management admit to mistakes, mentioning their impact
+          and contingency plans to overcome them? Key information can be
+          found in letter to shareholders in reports.
+        keywords: [admits mistakes, contingency plan, letter to shareholders, accountability]
+      - id: management_consistency_transparency
+        text: "Is the company consistent and transparent in its message?"
+        keywords: [consistent messaging, transparency, disclosure]
+      - id: management_ceo_tone
+        text: >-
+          In the letter to shareholders, does the CEO sound pessimistic and
+          seem to be making excuses, blaming or citing new challenges with
+          no plans to overcome them?
+        keywords: [CEO letter tone, excuses, blame, pessimistic, challenges]
+
+  - header: "Management qualifications and experience"
+    questions:
+      - id: management_key_members
+        text: "Who are the key members of management?"
+        keywords: [key management, board of directors, executive team, management profile]
+      - id: management_background
+        text: "What is the background (experience, skills, qualifications) of management?"
+        keywords: [management experience, qualifications, biography, prior experience, skills]
+
+  - header: "Understanding the business fundamentals"
+    questions:
+      - id: fundamentals_core_business
+        text: >-
+          What is the company's core business and how does the company make
+          money (i.e. what are products/services the business is providing
+          to consumers?)
+        keywords: [core business, business model, products, services, revenue model]
+      - id: fundamentals_segment_revenue
+        text: >-
+          For each business segments, what are the largest products or
+          services contributing to the revenue or earnings?
+        keywords: [business segment, revenue contribution, earnings breakdown, largest products]
+      - id: fundamentals_customer_concentration
+        text: "Is the customer largely a single or concentrated customer base?"
+        keywords: [customer concentration, key customer, customer base, revenue concentration]
+      - id: fundamentals_geographical_markets
+        text: "Which geographical markets are the company serving?"
+        keywords: [geographical markets, regions served, geographic exposure]
+      - id: fundamentals_demographic_trends
+        text: "What are demographic trends in the geographical markets a company is serving?"
+        keywords: [demographic trends, population growth, ageing population, market demographics]
+      - id: fundamentals_market_share
+        text: >-
+          How large is its market share based on aspects such as its core
+          businesses and consumer profile?
+        keywords: [market share, market position, consumer profile]
+      - id: fundamentals_key_risks
+        text: "What are the key risks faced by the company?"
+        keywords: [key risks, risk factors, principal risks]
+      - id: fundamentals_competitors
+        text: "Who are the competitors?"
+        keywords: [competitors, competition, rivals, industry peers]
+
+  - header: "Company Growth"
+    questions:
+      - id: growth_drivers_strategies
+        text: >-
+          What are growth drivers/strategies in keeping the business growing
+          for the past few years?
+        keywords: [growth drivers, growth strategy, historical growth]
+      - id: growth_future_plans
+        text: >-
+          What are the future plans/initiatives taken to grow the business
+          further and increase shareholders' value? (eg. upcoming products,
+          expansion plans, acquisitions)
+        keywords: [future plans, expansion plans, acquisitions, upcoming products, shareholder value]
+      - id: growth_capital_allocation
+        text: >-
+          Is there effective capital allocation of extra cash by management
+          to create more values for shareholders?
+        keywords: [capital allocation, cash deployment, shareholder value, reinvestment]
+
+  - header: "Competitive advantage"
+    skill_file: skills.md  # injected as extra framing when generating THIS header's answer (see app/retrieval/answer_generator.py)
+    questions:
+      - id: competitive_advantage
+        text: "What is the company's competitive advantage?"
+        keywords: [competitive advantage, moat, market leadership, barriers to entry]

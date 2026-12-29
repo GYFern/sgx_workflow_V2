@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+output/*
+# One example run is published in full: report.md, flagged.csv, watchlist.csv
+!output/2026-12-15_100227/

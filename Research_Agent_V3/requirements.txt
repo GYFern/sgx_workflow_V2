@@ -1,0 +1,16 @@
+# All already installed in the shared ..\.venv_invest (the workflow's, in Investment_Workflow).
+python-dotenv>=1.0
+pyyaml>=6.0
+openpyxl>=3.1      # data/token_usage.xlsx and data/batch_log.xlsx; also parses .xlsx source documents
+python-docx>=1.0   # .docx source documents (ingestion/doc_parser.py)
+python-pptx>=1.0   # .pptx source documents (ingestion/doc_parser.py)
+
+# --- Gemini (vision/table description and concept extraction) ---
+google-genai>=0.3
+pydantic>=2.0
+
+# --- mcp_servers/yfinance_server.py: not used by ingestion; kept because
+# summary_agent loads it by file path for its quantitative section ---
+mcp>=1.9,<2
+yfinance>=0.2
+tabulate>=0.9      # DataFrame.to_markdown

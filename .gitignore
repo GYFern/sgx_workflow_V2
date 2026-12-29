@@ -1,0 +1,66 @@
+# sgx_workflow_V2: one repo for the orchestrator, all five agents and the eval
+# pipeline. Each agent's own .gitignore still applies inside its folder (data/,
+# output/, caches); the rules here apply to the whole repo.
+
+# Annual reports (~160 MB of PDFs): too large for git, and the extraction agent
+# can download them again.
+Data_Reports_for Agents/*
+# ...except the one annual report behind the published N2IU.SI examples
+# (Mapletree Pan Asia Commercial Trust's FY2025 report, as filed on SGX, 7.4 MB)
+!Data_Reports_for Agents/Mapletree Pan Asia Commercial Trust/
+
+# Secrets -- API keys live in each agent's .env. Never commit them.
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+
+# Jupyter (evals/calibration_cutoff.ipynb): autosave copies
+.ipynb_checkpoints/
+
+# Generated per run (also ignored per agent; repeated here as a safety net)
+*/output/*
+# ...except one example search run, published so readers can see what the
+# search agent finds (report.md, flagged.csv and watchlist.csv)
+!search_agent/output/2026-12-15_100227/
+orchestrator/data/
+extraction_data_agent/data/
+summary_agent/data/
+analyst_agent/data/
+Research_Agent_V3/data/ocr_cache/
+Research_Agent_V3/data/resolved_cache/
+Research_Agent_V3/data/bundles/
+Research_Agent_V3/data/*.xlsx
+# Research_Agent_V2 (kept for reference, not run): code only, no caches/logs/reports
+Research_Agent_V2/data/
+Research_Agent_V2/reports/*.md
+Research_Agent_V2/reports/dashboard.xlsx
+
+# Office lock files (an open Word/Excel file leaves ~$name.docx behind)
+~$*
+
+# Editor / OS
+.vscode/
+.claude/
+Thumbs.db
+desktop.ini
+
+# Eval pipeline (evals/README.md): per-loop reports, calibration.md and
+# calibration_cases.xlsx (evals/output/), judge token log, DeepEval cache.
+# Kept: evals/data/baselines.json and history.json -- small JSON state the
+# dev/regression checks compare against -- and evals/data/v1/ (V1's baselines).
+evals/output/
+evals/data/token_usage.xlsx
+evals/data/token_usage_pending.csv
+.deepeval/
+
+# Personal notes and drafts -- kept locally, not published
+/Building of Production-Grade Eval Pipeline.txt
+/eval_notes.txt
+/sgx_workflow_version_control.docx

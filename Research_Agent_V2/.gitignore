@@ -1,0 +1,28 @@
+.venv_invest/
+__pycache__/
+*.pyc
+.env
+
+# Derived caches/bundles -- regenerable via ingestion/fetch_and_ingest_batch.py
+# from the source documents in "../Data_Reports_for Agents/" (outside this
+# repo), not meant to be committed.
+data/ocr_cache/
+data/resolved_cache/
+data/bundles/
+
+# Leftover from V1's ticker-based scheme -- no code reads from here anymore
+# (see companies.csv / DOCS_ROOT_DIR), kept only because it happened to get
+# copied in; not meant to be committed either.
+data/raw_reports/
+
+# Per-call Gemini token usage log (app/token_tracker.py), per-ingestion-batch
+# duration log (app/batch_tracker.py), and per-report-run duration log
+# (app/report_tracker.py) -- regenerated as the pipeline runs, not meant to
+# be committed.
+data/token_usage.xlsx
+data/batch_log.xlsx
+data/report_log.xlsx
+
+# Generated research reports and the cross-ticker dashboard (app/dashboard.py).
+reports/*.md
+reports/dashboard.xlsx

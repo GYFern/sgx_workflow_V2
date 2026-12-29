@@ -1,0 +1,49 @@
+{
+  "sgx-workflow-dev-summary.answer": {
+    "version": "commit-5b8dc3e",
+    "experiment": "sgx-workflow-dev-summary.answer-commit-5b8dc3e-4948e29d",
+    "date": "2026-11-13T13:27:10",
+    "pass_rate": 0.333,
+    "passed": [
+      "923dae35-483e-4432-9927-58bb1a632375"
+    ],
+    "tests_run": [
+      "923dae35-483e-4432-9927-58bb1a632375",
+      "aa0bd419-fdb5-4e21-8125-dee69e914384",
+      "e2d45766-f124-4f90-9882-f782def7a5af"
+    ]
+  },
+  "sgx-workflow-dev-analyst.call": {
+    "version": "commit-5b8dc3e",
+    "experiment": "sgx-workflow-dev-analyst.call-commit-5b8dc3e-63af23bc",
+    "date": "2026-11-13T13:33:59",
+    "pass_rate": 0.0,
+    "passed": [],
+    "tests_run": [
+      "12ce92b0-315a-4a5b-b0ec-e185d658ee5f",
+      "b0cddbb1-5210-4217-8981-bb8299f449bb",
+      "f3df3a96-2bab-43c7-a578-5b56acc417fa"
+    ]
+  },
+  "sgx-workflow-dev-v3.page": {
+    "version": "commit-5b8dc3e",
+    "experiment": "sgx-workflow-dev-v3.page-commit-5b8dc3e-aafb60ae",
+    "date": "2026-11-13T13:40:58",
+    "pass_rate": 0.571,
+    "passed": [
+      "004e1d20-346e-48b8-b0e5-9b74c68aec0b",
+      "0ff850ec-e4ee-4dd1-9066-9e8178ccaf15",
+      "731063d7-ac59-406a-98ec-ace740219f1e",
+      "b8cc518e-a06b-4f63-a83b-c308cd9e881c"
+    ],
+    "tests_run": [
+      "004e1d20-346e-48b8-b0e5-9b74c68aec0b",
+      "0ff850ec-e4ee-4dd1-9066-9e8178ccaf15",
+      "731063d7-ac59-406a-98ec-ace740219f1e",
+      "8195a49e-0f46-4fda-b216-3bf8227db57d",
+      "b8cc518e-a06b-4f63-a83b-c308cd9e881c",
+      "c33bba13-e891-4a4a-a2d5-95c93fe7e416",
+      "cb967783-6734-464a-8922-fa02e9e107b9"
+    ]
+  }
+}

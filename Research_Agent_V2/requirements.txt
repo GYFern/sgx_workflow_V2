@@ -1,0 +1,21 @@
+mcp>=1.9,<2  # v2 renamed FastMCP -> MCPServer; the copied yfinance/searxng servers target v1
+yfinance>=0.2
+httpx>=0.27
+python-dotenv>=1.0
+tabulate>=0.9
+pyyaml>=6.0
+openpyxl>=3.1  # writes data/token_usage.xlsx (see app/token_tracker.py); also parses .xlsx source documents (ingestion/doc_parser.py)
+beautifulsoup4>=4.12  # HTML page extraction for the web-search fallback (see app/web_extract.py)
+lxml>=5.0             # bs4's parser backend
+pypdf>=4.0             # PDF text extraction for the web-search fallback
+python-docx>=1.0      # .docx source documents (ingestion/doc_parser.py)
+python-pptx>=1.0      # .pptx source documents (ingestion/doc_parser.py)
+
+# --- Gemini (cloud API for vision/table description, concept extraction,
+# QA answer generation, and web-search fallback synthesis) ---
+google-genai>=0.3
+pydantic>=2.0
+
+# --- Stage 4: hybrid search + reranking (local, no API calls) ---
+sentence-transformers>=3.0
+rank_bm25>=0.2

@@ -1,0 +1,4 @@
+# All installed in the shared ..\.venv_invest.
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=3.0
+python-dotenv>=1.0

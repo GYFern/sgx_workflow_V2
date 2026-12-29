@@ -1,0 +1,55 @@
+{
+  "sgx-workflow-v2-summary.answer:regression": {
+    "version": "commit-23507b2",
+    "experiment": "sgx-workflow-v2-summary.answer-regression-commit-23507b2-8a709f6a",
+    "date": "2026-11-23T15:51:09",
+    "pass_rate": 0.5,
+    "passed": [
+      "c4f6cb1f-d54e-4d20-9471-f47b4af0fad4"
+    ],
+    "tests_run": [
+      "55cbe524-db62-479b-8c4d-c5b6aa3b7053",
+      "c4f6cb1f-d54e-4d20-9471-f47b4af0fad4"
+    ]
+  },
+  "sgx-workflow-v2-analyst.call:regression": {
+    "version": "commit-23507b2",
+    "experiment": "sgx-workflow-v2-analyst.call-regression-commit-23507b2-9250bbc4",
+    "date": "2026-11-23T15:52:35",
+    "pass_rate": 0.5,
+    "passed": [
+      "d7ac8c2f-3893-4293-9d5a-cd0f5cb5dce7"
+    ],
+    "tests_run": [
+      "84658eeb-3db8-4139-824b-bb7b288d4db6",
+      "d7ac8c2f-3893-4293-9d5a-cd0f5cb5dce7"
+    ]
+  },
+  "sgx-workflow-v2-v3.page:regression": {
+    "version": "commit-23507b2",
+    "experiment": "sgx-workflow-v2-v3.page-regression-commit-23507b2-71adb2b3",
+    "date": "2026-11-23T15:53:57",
+    "pass_rate": 1.0,
+    "passed": [
+      "d5ea3d65-9c3c-4fa2-8351-591b19fab54e",
+      "f6e8d549-e277-4cbd-bb62-ae03adeb9544"
+    ],
+    "tests_run": [
+      "d5ea3d65-9c3c-4fa2-8351-591b19fab54e",
+      "f6e8d549-e277-4cbd-bb62-ae03adeb9544"
+    ]
+  },
+  "sgx-workflow-v2-v3.image:regression": {
+    "version": "commit-23507b2",
+    "experiment": "sgx-workflow-v2-v3.image-regression-commit-23507b2-3501cfc1",
+    "date": "2026-11-23T15:55:13",
+    "pass_rate": 0.5,
+    "passed": [
+      "30220510-1c1b-4b58-8c06-ced5b6f4d6f3"
+    ],
+    "tests_run": [
+      "30220510-1c1b-4b58-8c06-ced5b6f4d6f3",
+      "e40f0c9a-e646-410b-8256-bdda4f82a9a7"
+    ]
+  }
+}

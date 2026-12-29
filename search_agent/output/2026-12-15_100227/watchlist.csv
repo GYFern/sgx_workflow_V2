@@ -1,0 +1,15 @@
+ticker,name,score,criteria_met,score_change,flagged,passes_floors,price,price_change_pct,last_run,currency,pe,peg,pb,range_52w,div_yield,market_cap_sgd_b,traded_value_sgd_m,approved_by,approved_on
+C07.SI,Jardine Matheson Southeast Asia Limited,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,0,True,True,23.5500,-1.17,"Tue 8 Dec 2026, 5:25pm",SGD,7.29,,0.68,9.51,6.17,9.31,7.23,yifen.gwee,2026-10-13
+C52.SI,ComfortDelGro Corporation Limited,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,1,True,True,1.1700,-5.65,"Tue 8 Dec 2026, 5:25pm",SGD,11.70,,0.98,11.36,6.80,2.53,8.10,yifen.gwee,2026-10-21
+HMN.SI,CapitaLand Ascott Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,0,True,True,0.8100,0.00,"Tue 8 Dec 2026, 5:25pm",SGD,11.57,,0.71,12.20,7.59,3.12,4.84,yifen.gwee,2026-10-19
+J69U.SI,Frasers Centrepoint Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,0,True,True,2.0900,1.46,"Tue 8 Dec 2026, 5:25pm",SGD,11.61,,0.90,17.65,6.00,4.28,16.49,yifen.gwee,2026-11-13
+K71U.SI,Keppel REIT,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,0,True,True,0.8000,0.63,"Tue 8 Dec 2026, 5:25pm",SGD,7.27,,0.64,8.70,4.42,3.99,10.47,yifen.gwee,2026-10-19
+ME8U.SI,Mapletree Industrial Trust,4,P/E <= 15; P/B <= 1; 52w position < 50%; Div yield >= 4%,0,True,True,1.6100,0.63,"Tue 8 Dec 2026, 5:25pm",SGD,0.27,,0.99,8.77,7.71,4.60,14.89,yifen.gwee,2026-12-03
+5E2.SI,Seatrium Limited,3,P/E <= 15; P/B <= 1; 52w position < 50%,0,True,True,1.3000,-1.52,"Tue 8 Dec 2026, 5:25pm",SGD,8.12,,0.60,7.63,2.34,4.40,26.76,yifen.gwee,2026-10-19
+AP4.SI,Riverstone Holdings Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,1,True,True,0.7250,-3.97,"Tue 8 Dec 2026, 5:25pm",SGD,14.50,,7.66,18.75,5.55,1.07,1.07,yifen.gwee,2026-10-21
+F03.SI,Food Empire Holdings Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,0,True,True,1.7400,3.57,"Tue 8 Dec 2026, 5:25pm",SGD,12.43,,1.87,14.52,4.83,1.14,2.60,yifen.gwee,2026-11-26
+G13.SI,Genting Singapore Limited,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,,True,True,0.5150,,"Tue 8 Dec 2026, 5:25pm",SGD,17.17,,0.77,4.84,7.84,6.21,12.28,yifen.gwee,2026-12-08
+J36.SI,Jardine Matheson Holdings Limited,3,P/B <= 1; 52w position < 50%; Div yield >= 4%,1,True,True,57.2100,-6.12,"Tue 8 Dec 2026, 5:25pm",USD,15.22,,0.59,14.70,4.09,21.70,33.73,yifen.gwee,2026-10-13
+U11.SI,United Overseas Bank Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,0,True,True,33.9700,-3.90,"Tue 8 Dec 2026, 5:25pm",SGD,8.47,,1.13,1.93,5.21,55.93,130.73,yifen.gwee,2026-11-23
+Y92.SI,Thai Beverage Public Company Limited,3,P/E <= 15; 52w position < 50%; Div yield >= 4%,0,True,True,0.4200,0.00,"Tue 8 Dec 2026, 5:25pm",SGD,10.50,,44.40,13.33,5.95,10.56,5.94,yifen.gwee,2026-10-26
+BS6.SI,Yangzijiang Shipbuilding (Holdings) Ltd.,2,P/E <= 15; Div yield >= 4%,0,False,True,4.4900,1.58,"Tue 8 Dec 2026, 5:25pm",SGD,9.76,,14.36,59.11,4.57,17.67,65.89,yifen.gwee,2026-12-07
